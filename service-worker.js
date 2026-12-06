@@ -1,11 +1,11 @@
-const CACHE_NAME = 'new-bud-to-boss-v3-2026-11-26';
+const CACHE_NAME = 'new-bud-to-boss-v3-root-icons-2026-11-26';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-180.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icon-180.png',
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
